@@ -1,3 +1,7 @@
+devops-capstone-project
+
+This project is the capstone project for the IBM DEVSECOPS Certificate.
+
 # DevOps Capstone Template
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
