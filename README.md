@@ -1,5 +1,7 @@
 devops-capstone-project
 
+![Build Status](https://github.com/ambassettbiz-cpu/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
+
 This project is the capstone project for the IBM DEVSECOPS Certificate.
 
 # DevOps Capstone Template
